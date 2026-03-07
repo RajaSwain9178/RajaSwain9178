@@ -1,6 +1,6 @@
 <img  src="https://readme-typing-svg.herokuapp.com?color=7C3BED&lines=Hi..!+I+am+RAJA+SWAIN" width="100%">
-✨ About Me
-   Aspiring to build a successful career in Computer Science Engineering, specializing in Cloud Computing and AWS technologies
+
+✨ Aspiring to build a successful career in Computer Science Engineering, specializing in Cloud Computing and AWS technologies
 
 🎓 Currently pursuing B.Tech at Centurion University of Technology and Management (CUTM)
 
