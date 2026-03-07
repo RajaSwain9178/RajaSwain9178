@@ -1,3 +1,4 @@
+<img  src="https://readme-typing-svg.herokuapp.com?color=7C3BED&lines=Hi..!+I+am+RAJA+SWAIN" width="100%">
 ✨ About Me
 
 🎓 Currently pursuing B.Tech at Centurion University of Technology and Management (CUTM)
